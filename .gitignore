@@ -1,0 +1,12 @@
+# temporary planning documents and agent instructions
+TEMP-PLANS/
+AGENTS.md
+
+# build artifacts
+build/
+cmake-build-*/
+
+# macos / editor
+.DS_Store
+.vscode/
+.idea/
